@@ -4,7 +4,7 @@
   "description": "P・SPO 店舗マップ＆ナビ | ローワーバックベンチ・スタディroom検索",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ff5500",
+  "background_color": "#ffffff",
   "theme_color": "#ff5500",
   "icons": [
     {
