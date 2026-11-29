@@ -1,0 +1,23 @@
+{
+  "name": "P・SPO 店舗マップ＆ナビ",
+  "short_name": "P・SPOナビ",
+  "description": "P・SPO 店舗マップ＆ナビ | ローワーバックベンチ・スタディroom検索",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ff5500",
+  "theme_color": "#ff5500",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
